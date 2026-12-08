@@ -1,0 +1,4 @@
+Place your professional headshot in this folder named:
+profile.jpg  (or profile.png / profile.webp)
+
+The Hero component will automatically detect and display it!

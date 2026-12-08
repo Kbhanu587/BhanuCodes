@@ -1,0 +1,119 @@
+.github-showcase-card {
+  padding: 2rem;
+}
+
+.github-profile-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.github-identity {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.1rem;
+  max-width: 680px;
+}
+
+.github-icon-box {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  background: var(--gradient-subtle);
+  border: 1px solid rgba(59, 130, 246, 0.35);
+  color: var(--accent-cyan);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.github-heading {
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.35rem;
+}
+
+.github-subtext {
+  color: var(--text-secondary);
+  font-size: 0.94rem;
+}
+
+.github-roadmap-strip {
+  margin-top: 1.65rem;
+  padding-top: 1.35rem;
+  border-top: 1px solid var(--glass-border);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.roadmap-item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  background: rgba(15, 23, 42, 0.6);
+  padding: 0.75rem 0.95rem;
+  border-radius: 8px;
+  border: 1px solid var(--glass-border);
+}
+
+.roadmap-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent-purple);
+  flex-shrink: 0;
+}
+
+.github-repos-grid {
+  margin-top: 1.65rem;
+  padding-top: 1.35rem;
+  border-top: 1px solid var(--glass-border);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.repo-mini-card {
+  padding: 1.1rem;
+  border-radius: 10px;
+  background: rgba(15, 23, 42, 0.72);
+  border: 1px solid var(--glass-border);
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  transition: border-color var(--transition), transform var(--transition);
+}
+
+.repo-mini-card:hover {
+  border-color: var(--accent-blue);
+  transform: translateY(-2px);
+}
+
+.repo-mini-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+  color: var(--accent-cyan);
+}
+
+.repo-desc {
+  font-size: 0.84rem;
+  color: var(--text-muted);
+}
+
+@media (max-width: 860px) {
+  .github-roadmap-strip,
+  .github-repos-grid {
+    grid-template-columns: 1fr;
+  }
+}
